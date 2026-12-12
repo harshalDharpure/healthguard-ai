@@ -1,16 +1,14 @@
 # HealthGuard AI
 
-A research demonstrator for wearable sensor analysis and fall detection.
+Replay synthetic wearable acceleration and inspect a simple threshold alert.
 
-> **Status: planned.** This repository is a starting point. It does not yet contain a working application, model, tests, or a live deployment.
+> **Status: local interview prototype.** Research demonstration only: no validated fall model, real wearable, medical monitoring, or clinical certification.
 
-## First milestone
+## Run locally
 
-Implement sensor replay and evaluate detection; this is not a clinical product.
+Requires Python 3.10 or newer and no external dependencies. Run `python app.py`, then open http://127.0.0.1:8000. Run `python -m unittest -v` for the scenario tests.
 
-## Progress and evidence
-
-Implementation and verification results will be added as work is completed. There are no measured benchmarks or public demo URLs to report yet.
+The public handler supports only predefined fictional scenarios. It stores no data and performs no external actions. It has not yet been deployed or verified.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
